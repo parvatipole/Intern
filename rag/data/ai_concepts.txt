@@ -1,0 +1,16 @@
+Artificial Intelligence Concepts
+
+Machine Learning: A subset of AI that enables systems to learn and improve from experience without being explicitly programmed.
+
+Deep Learning: A subset of machine learning that uses neural networks with multiple layers to process data.
+
+Natural Language Processing: The ability of computers to understand, interpret, and generate human language.
+
+Computer Vision: Technology that enables computers to interpret and understand visual information from the world.
+
+Key AI Applications:
+- Image recognition and classification
+- Speech recognition and synthesis
+- Text analysis and generation
+- Recommendation systems
+- Autonomous vehicles

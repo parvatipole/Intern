@@ -1,0 +1,23 @@
+Retrieval-Augmented Generation (RAG)
+
+RAG combines retrieval-based methods with generative models to provide more accurate and contextually relevant responses.
+
+How RAG Works:
+1. Query processing and understanding
+2. Document retrieval from knowledge base
+3. Context integration with generative model
+4. Response generation with retrieved information
+
+Benefits:
+- Improved accuracy with factual information
+- Reduced hallucinations in responses
+- Ability to handle domain-specific knowledge
+- Better explainability of answers
+
+Vector Databases: Specialized databases for storing and searching vector embeddings efficiently.
+
+Popular Vector Databases:
+- ChromaDB
+- Pinecone
+- Weaviate
+- FAISS

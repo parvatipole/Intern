@@ -1,0 +1,18 @@
+Image Processing Techniques
+
+OCR (Optical Character Recognition): Technology that converts images of text into machine-readable text.
+
+Image Classification: Assigning labels to images based on their content.
+
+Object Detection: Identifying and locating objects within images.
+
+Image Segmentation: Dividing an image into meaningful parts or regions.
+
+Feature Extraction: Identifying distinctive features in images for analysis.
+
+Common Use Cases:
+- Document digitization
+- Medical image analysis
+- Quality control in manufacturing
+- Facial recognition
+- Autonomous navigation
